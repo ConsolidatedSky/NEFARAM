@@ -28,24 +28,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/ConsolidatedSky/NEFARAM/main/logowithimage.jpg",
       "readme": "https://github.com/ConsolidatedSky/NEFARAM/wiki",
-      "download": "https://authored-files.wabbajack.org/NEFARAM.wabbajack_9be2ffd2-aeb8-4c1e-a748-ee4c5105f620",
+      "download": "https://authored-files.wabbajack.org/NEFARAM.wabbajack_8e8a3a40-7a59-4272-8932-c3ac3d7c6178",
       "machineURL": "NEFARAM",
       "discordURL": "https://discord.gg/PdzCvGsbv4",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "/HDTnrgdcDI=",
-      "Size": 2537704374,
+      "Hash": "jcGclZPDO5g=",
+      "Size": 2537757568,
       "NumberOfArchives": 2338,
       "SizeOfArchives": 200864239371,
-      "NumberOfInstalledFiles": 462526,
-      "SizeOfInstalledFiles": 289506621861,
-      "TotalSize": 490370861232
+      "NumberOfInstalledFiles": 462534,
+      "SizeOfInstalledFiles": 289506817429,
+      "TotalSize": 490371056800
     },
     "version": "18.0.3",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-08T07:06:30.9835089Z",
+    "dateUpdated": "2026-12-08T08:50:53.5845582Z",
     "repositoryName": ""
   }
 ]
